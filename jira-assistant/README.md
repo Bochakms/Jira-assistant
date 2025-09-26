@@ -1,6 +1,6 @@
-# Forge Hello World
+<!-- # Forge Hello World
 
-This project contains a Forge app written in Javascript that displays `Hello World!` in a Jira project page. 
+This project contains a Forge app written in Javascript that displays `Hello World!` in a Jira project page.
 
 See [developer.atlassian.com/platform/forge/](https://developer.atlassian.com/platform/forge) for documentation and tutorials explaining Forge.
 
@@ -36,4 +36,4 @@ forge tunnel
 - Use the `forge deploy` command when you want to persist code changes.
 - Use the `forge install` command when you want to install the app on a new site.
 - Once the app is installed on a site, the site picks up the new app changes you deploy without needing to rerun the install command.
-
+ -->

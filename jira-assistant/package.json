@@ -1,20 +1,37 @@
 {
-  "name": "jira-project-page-ui-kit",
-  "version": "1.1.22",
-  "main": "index.js",
+  "name": "jira-project-assistant",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.ts",
   "license": "MIT",
   "private": true,
   "scripts": {
-    "lint": "eslint src/**/*"
-  },
-  "devDependencies": {
-    "eslint": "^8.56.0",
-    "eslint-plugin-react-hooks": "^4.6.0"
+    "develop": "forge tunnel",
+    "build": "forge build",
+    "deploy": "forge deploy",
+    "install": "forge install",
+    "lint": "eslint src --ext ts,tsx",
+    "start": "forge run",
+    "dev": "forge tunnel"
   },
   "dependencies": {
+    "@emotion/react": "^11.11.0",
+    "@emotion/styled": "^11.11.0",
+    "@forge/api": "^6.1.2",
     "@forge/bridge": "5.5.0",
     "@forge/react": "11.3.0",
     "@forge/resolver": "1.7.0",
-    "react": "^18.2.0"
+    "@mui/icons-material": "^5.14.0",
+    "@mui/material": "^5.14.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "zustand": "^4.4.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.24",
+    "@types/react-dom": "^18.3.7",
+    "eslint": "^8.56.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "typescript": "^5.9.2"
   }
 }
